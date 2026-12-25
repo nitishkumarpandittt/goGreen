@@ -24,7 +24,7 @@ This script creates automated Git commits with dates from the past year, allowin
 
 1. Clone this repository:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/nitishkumarpandittt/goGreen.git
 cd goGreen
 ```
 
